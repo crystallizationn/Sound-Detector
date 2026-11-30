@@ -64,9 +64,7 @@ You need to have the following:
 
 Watch the video on how to create a Webhook URL for yourself:  
 
-<video width="800" controls>
-  <source src="https://github.com/user-attachments/assets/f54a4fff-6897-4704-860c-24cd994fd8e7" type="video/mp4">
-</video>
+https://github.com/user-attachments/assets/f54a4fff-6897-4704-860c-24cd994fd8e7
 
 Click on `New Webhook` to make another webhook if you want to receive live volume reports (assuming your first is for notifications).
 

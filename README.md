@@ -16,25 +16,29 @@ when the detected device audio passes a configurable threshold, and can also opt
 <img width="383" height="177" alt="ExceededThreshold" src="https://github.com/user-attachments/assets/afbfd510-637f-4ca1-ac10-4d0416357cbd" />
 <img width="310" height="210" alt="VolumeReport" src="https://github.com/user-attachments/assets/6faa9bd0-9f92-4eef-a307-4daad60a8e02" />
 
----
-
 ## Installation & Setup
+
+Go to the `GitHub Releases` page (or just **Releases**) on the right sidebar of this repository, and find **versions v2.0.0 or more.**   
+From the `Assets` section, download the correct files for your operating system (i.e .dmg for macOS, .exe for Windows).  
+
+---
 
 ### macOS
 
 Open the `.dmg` file and drag the Sound Detector app into the Applications folder.  
 If macOS blocks you from opening the app, open **System Settings > Privacy & Security** and allow the app to run.  
-Grant any requested microphone or audio input access so it can listen to the selected device.
+
+> Grant any requested microphone or audio input access so it can listen to the selected device.
 
 ---
 
 ### Windows
 
 Open the `.exe` file and double-click it.
-If Windows SmartScreen displays a warning, confirm that the file came from the project's Releases page before choosing **More info > Run anyway**.  
-Allow audio input access if Windows requests it.
+If Windows SmartScreen displays a warning,  
+confirm that the file came from the project's Releases page before choosing **More info > Run anyway**.  
 
-Ensure your desktop session and selected audio input allow the program to capture the audio you want to monitor.
+> Ensure your desktop session and selected audio input allow the program to capture the audio you want to monitor.
 
 ---
 
@@ -43,10 +47,10 @@ Ensure your desktop session and selected audio input allow the program to captur
 The program listens to an audio input device.  
 To capture internal desktop or game audio, you may need a virtual audio device and must route the audio output to it.
 
-On macOS, a virtual device such as BlackHole 2ch can route system audio to the program.  
-On Windows, options can include VB-Cable or Stereo Mix / “What U Hear,” depending on the device and setup.  
+On macOS, a virtual device such as **BlackHole 2ch** can route system audio to the program.  
+On Windows, options can include **VB-Cable or Stereo Mix or What U Hear** depending on the device and setup.  
 
-Select and verify the appropriate input device in your system's audio settings.
+> Select and verify the appropriate input device in your system's audio settings.
 
 ---
 
@@ -57,7 +61,7 @@ You need to have the following:
 * Your Discord user ID
 * One or two Discord webhook URLs connecting to your Discord server
 
-Watch the video on how to create a Webhook URL to use.
+Watch the video on how to create a Webhook URL for yourself:  
 
 https://github.com/user-attachments/assets/f54a4fff-6897-4704-860c-24cd994fd8e7
 
@@ -72,12 +76,10 @@ Then right click your Discord username and copy User ID.
 
 ## Configuration
 
-Running the script will automatically create an .env file in your user directory.  
+Running the script will automatically create an `.env` file in your user directory (or internal app folder).  
 Add your Discord webhook URL(s) and Discord user ID through the GUI that opens up.  
 
 To edit your settings, you can also change the values through the GUI or through the `config.json` file.
-
----
 
 ## Troubleshooting
 
@@ -89,8 +91,6 @@ To edit your settings, you can also change the values through the GUI or through
 | `sounddevice.PortAudioError` | Input device disconnected, unavailable, or busy | Check that the selected input or virtual audio device is connected and active. |
 | `zoneinfo.ZoneInfoNotFoundError` | Time zone database is unavailable | Install system time zone data; on some Windows Python setups, install `tzdata`. |
 | `ModuleNotFoundError` | Required Python package is missing | Install the packages listed under **Requirements**. |
-
----
 
 ## Developer Notes
 

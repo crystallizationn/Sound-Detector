@@ -3,7 +3,7 @@
 ; Non-commercial use only.
 
 #define MyAppName "Sound Detector"
-#define MyAppVersion "2.1.0"
+#define MyAppVersion "2.2.0"
 #define MyAppPublisher "crystallizationn"
 #define MyAppURL "https://github.com/crystallizationn/Sound-Detector"
 #define MyAppExeName "Sound Detector.exe"

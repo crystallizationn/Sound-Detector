@@ -49,7 +49,7 @@ jobs:
           --clean
           ${{ matrix.pyinstaller_args }}
           --name "${{ matrix.executable }}"
-          scripts/sound_detector.py
+          src/sound_detector.py
 
       - name: Add microphone permissions and package DMG (macOS)
         if: runner.os == 'macOS'

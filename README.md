@@ -1,10 +1,10 @@
+# Sound Detector
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/55ee69cf-09ea-4f6b-b7c3-ff2862bff748" alt="Sound Detector Icon" width="128" height="128" />
   <br />
   <strong>Sound Detector App (Available for macOS and Windows)</strong>
 </p>
-
-# Sound Detector
 
 Sound Detector app that actively listens for your device audio in the background.
 
@@ -56,18 +56,21 @@ On Windows, options can include **VB-Cable or Stereo Mix or What U Hear** depend
 
 ### Discord Server Setup
 
-You need to have the following:  
+You need to have the following:
+
 * A Discord server
 * Your Discord user ID
 * One or two Discord webhook URLs connecting to your Discord server
 
 Watch the video on how to create a Webhook URL for yourself:  
 
-https://github.com/user-attachments/assets/f54a4fff-6897-4704-860c-24cd994fd8e7
+<video width="800" controls>
+  <source src="https://github.com/user-attachments/assets/f54a4fff-6897-4704-860c-24cd994fd8e7" type="video/mp4">
+</video>
 
 Click on `New Webhook` to make another webhook if you want to receive live volume reports (assuming your first is for notifications).
 
-```
+```text
 To get your Discord user ID, you need to go to your User Settings.  
 Scroll to the bottom on the left side bar, find Developer, and enable Developer Mode  
 

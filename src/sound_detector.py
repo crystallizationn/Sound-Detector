@@ -15,9 +15,9 @@ from datetime import datetime, timezone
 from dotenv import load_dotenv
 
 # Sound Detector Script
-# v2.1.0
+# v2.2.0
     
-version = "v2.1.0"
+version = "v2.2.0"
 volume_bar: ttk.Progressbar | None = None
 
 

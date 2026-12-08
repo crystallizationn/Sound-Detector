@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/55ee69cf-09ea-4f6b-b7c3-ff2862bff748" alt="Sound Detector Icon" width="128" height="128" />
   <br />
-  <strong>Sound Detector App (Available for macOS and Windows)</strong>
+  <strong>Sound Detector Application (Available for macOS and Windows)</strong>
 </p>
 
 Sound Detector app that actively listens for your device audio in the background.
@@ -28,8 +28,6 @@ From the `Assets` section, download the correct files for your operating system 
 Open the `.dmg` file and drag the Sound Detector app into the Applications folder.  
 If macOS blocks you from opening the app, open **System Settings > Privacy & Security** and allow the app to run.  
 
-> Grant any requested microphone or audio input access so it can listen to the selected device.
-
 ---
 
 ### Windows
@@ -37,8 +35,6 @@ If macOS blocks you from opening the app, open **System Settings > Privacy & Sec
 Open the `.exe` file and double-click it.
 If Windows SmartScreen displays a warning,  
 confirm that the file came from the project's Releases page before choosing **More info > Run anyway**.  
-
-> Ensure your desktop session and selected audio input allow the program to capture the audio you want to monitor.
 
 ---
 
@@ -50,7 +46,10 @@ To capture internal desktop or game audio, you may need a virtual audio device a
 On macOS, a virtual device such as **BlackHole 2ch** can route system audio to the program.  
 On Windows, options can include **VB-Cable or Stereo Mix or What U Hear** depending on the device and setup.  
 
-> Select and verify the appropriate input device in your system's audio settings.
+> [!IMPORTANT]
+> **Select and verify the appropriate input device in your system's audio settings.**  
+> **Grant any requested microphone or audio input access so it can listen to the selected device.**  
+> **Ensure your desktop session and selected audio input allow the program to capture the audio you want to monitor.**  
 
 ---
 
@@ -66,14 +65,20 @@ Watch the video on how to create a Webhook URL for yourself:
 
 https://github.com/user-attachments/assets/f54a4fff-6897-4704-860c-24cd994fd8e7
 
-Click on `New Webhook` to make another webhook if you want to receive live volume reports (assuming your first is for notifications).
+> [!CAUTION]
+> **This application is intended strictly for use on servers/webhooks you own or have explicit permission to manage.**  
+> **Please do NOT use this tool to spam, harass, or send unauthorized messages to other third-party Discord servers.**  
+> **Misuse may violate Discord's Terms of Service and result in your OWN account termination.**  
+> **I will not be responsible for any damage or misuse of the program that is outside of my control.**
 
-```text
-To get your Discord user ID, you need to go to your User Settings.  
-Scroll to the bottom on the left side bar, find Developer, and enable Developer Mode  
+> [!TIP]
+> If you want to create another Webhook URL, click on the small `New Webhook` button.  
+> It's also good practice to rename the webhook bots and create designated channels for them to send their messages in.
 
-Then right click your Discord username and copy User ID.
-```
+> [!NOTE]
+> To get your Discord user ID, you need to go to your User Settings.   
+> Scroll to the bottom on the left sidebar, find Developer, and enable Developer Mode.  
+> Then right-click your Discord username and copy User ID.
 
 ## Configuration
 

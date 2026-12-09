@@ -2,10 +2,14 @@ import os
 import sys
 import threading
 import time
-import numpy as np
-import sounddevice as sd
 import requests
 import json
+import settings
+import gui
+import discord_api
+import audio
+import numpy as np
+import sounddevice as sd
 import tkinter as tk
 from tkinter import *
 from tkinter import messagebox, ttk
@@ -20,17 +24,6 @@ from dotenv import load_dotenv
 version = "v2.2.0"
 volume_bar: ttk.Progressbar | None = None
 
-
-def show_fatal_error(title: str, message: str) -> None:
-    """
-    Display an error popup even if the main Tkinter window isn't open yet.
-    """
-    root = tk.Tk()
-    root.withdraw()
-    messagebox.showerror(title=title, message=message)
-    root.destroy()
-    sys.exit(1)
-    
 
 def submit(
     noiseThreshold: Entry,
@@ -623,7 +616,7 @@ def find_audio_device() -> tuple[int, int]:
     try:
         devices = sd.query_devices()
     except Exception:
-        show_fatal_error("Audio Device Failure", "Cannot query audio devices")
+        settings.show_fatal_error("Audio Device Failure", "Cannot query audio devices")
         sys.exit(1)
 
     for i, dev in enumerate(devices):
@@ -641,7 +634,7 @@ def find_audio_device() -> tuple[int, int]:
         if dev["max_input_channels"] > 0:
             return i, dev["max_input_channels"]
 
-    show_fatal_error("Audio Device Failure", "No valid audio input device(s) found")
+    settings.show_fatal_error("Audio Device Failure", "No valid audio input device(s) found")
     sys.exit(1)
 
 

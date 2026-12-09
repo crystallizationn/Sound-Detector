@@ -11,7 +11,7 @@ Sound Detector app that actively listens for your device audio in the background
 Works by using Discord webhook URLs and Discord API to send notifications to your Discord server  
 when the detected device audio passes a configurable threshold, and can also optionally send live volume reports.  
 
-<img width="800" height="520" alt="SoundDetectorDemo" src="images/SoundDetectorDemo.gif" />
+<img width="800" height="520" alt="SoundDetectorDemo" src="assets/SoundDetectorDemo.gif" />
 
 <img width="383" height="177" alt="ExceededThreshold" src="https://github.com/user-attachments/assets/afbfd510-637f-4ca1-ac10-4d0416357cbd" />
 <img width="310" height="210" alt="VolumeReport" src="https://github.com/user-attachments/assets/6faa9bd0-9f92-4eef-a307-4daad60a8e02" />

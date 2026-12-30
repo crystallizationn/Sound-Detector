@@ -109,7 +109,7 @@ Package Versions:
 * `sounddevice==0.5.6`
 * `python-dotenv==1.2.3`
 * `tzdata==2026.6`
-* `pytz==2026.3.post1` (for non-released version of v0.31)
+* `pytz==2026.3.post1` (for non-released version of v0.3.1)
 * `pillow==13.0.0`  
 
 Discord Color Values:

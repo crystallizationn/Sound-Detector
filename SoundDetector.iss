@@ -36,7 +36,7 @@ LicenseFile=Z:\Users\jameslin\Documents\SoundDetector\LICENSE
 ;PrivilegesRequired=lowest
 OutputDir=Z:\Users\jameslin\Documents\SoundDetector\dist
 OutputBaseFilename=SoundDetectorSetup
-SetupIconFile=Z:\Users\jameslin\Documents\SoundDetector\images\SoundDetectorIcon.ico
+SetupIconFile=Z:\Users\jameslin\Documents\SoundDetector\assets\SoundDetectorIcon.ico
 SolidCompression=yes
 WizardStyle=modern dynamic
 

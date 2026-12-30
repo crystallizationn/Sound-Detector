@@ -47,6 +47,7 @@ jobs:
           python -m PyInstaller
           --noconfirm
           --clean
+          --paths src
           ${{ matrix.pyinstaller_args }}
           --name "${{ matrix.executable }}"
           src/sound_detector.py
